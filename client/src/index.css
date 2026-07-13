@@ -1,0 +1,230 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background: #f5f7fb;
+}
+
+/* Navbar */
+
+.navbar{
+  background: #6c63ff !important;
+}
+
+/* Content */
+
+.content{
+  min-height: 100vh;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* Login & Register */
+
+.register-form{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.register-form form{
+  width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* Filters */
+
+.filters{
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.filters h6{
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* Icons */
+
+.switch-icons{
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-size: 25px;
+}
+
+.anticon svg{
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.active-icon{
+  color: #6c63ff;
+}
+
+.inactive-icon{
+  color: #999;
+}
+
+/* Buttons */
+
+.btn-primary{
+  background: #6c63ff !important;
+  border: none !important;
+  border-radius: 10px !important;
+  padding: 8px 20px !important;
+}
+
+.save-btn{
+  width: 100%;
+  height: 50px;
+  border: none;
+  border-radius: 12px;
+  background: #6c63ff;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-btn:hover{
+  background: #574bdb;
+}
+
+/* Modal */
+
+.transaction-modal .ant-modal-content{
+  border-radius: 20px;
+  padding: 25px;
+}
+
+.transaction-modal .ant-modal-header{
+  border-bottom: none;
+}
+
+.transaction-modal .ant-modal-title{
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.transaction-form .ant-input,
+.transaction-form .ant-select-selector{
+  height: 48px !important;
+  border-radius: 12px !important;
+}
+
+.transaction-form textarea{
+  border-radius: 12px !important;
+}
+
+/* Table */
+
+.ant-table-wrapper{
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.ant-table-thead > tr > th{
+  background: #f7f7ff !important;
+  font-weight: 600;
+}
+
+.ant-table-tbody > tr:hover > td{
+  background: #f5f4ff !important;
+}
+
+/* Analytics */
+
+.analytics-wrapper{
+  padding: 10px;
+}
+
+.analytics-card{
+  border: none !important;
+  border-radius: 20px !important;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.analytics-card .card-header{
+  background: #6c63ff;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 15px;
+}
+
+.analytics-card .card-body{
+  padding: 20px;
+}
+
+.analytics-heading{
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.category-card{
+  border: none !important;
+  border-radius: 15px !important;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  margin-bottom: 15px;
+}
+
+.category-card .card-body{
+  padding: 15px;
+}
+
+.category-card h5{
+  text-transform: capitalize;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.analytics-wrapper .ant-progress-circle{
+  margin: 10px;
+}
+
+.analytics-wrapper .text-success,
+.analytics-wrapper .text-danger{
+  font-weight: 600;
+}
+
+.analytics-heading{
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.bg-peach{
+  background: #6c63ff;
+  background-color: #6c63ff;
+  padding: 12px 15px;
+  border-radius: 10px;
+}
+
+.footer-text{
+  margin: 0;
+  padding: 15px 0;
+  color: white;
+  font-weight: 500;
+}
