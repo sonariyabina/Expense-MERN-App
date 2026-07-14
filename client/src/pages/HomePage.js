@@ -71,7 +71,7 @@ const getAllTransactions = useCallback(async () => {
     setLoading(true);
 
    const res = await axios.post(
-  'https://expense-mern-app-liay.onrender.com/api/v1/transactions/get-transaction',
+  '/api/v1/transactions/get-transaction',
   {
     userid: user._id,
     frequency,
@@ -103,7 +103,7 @@ const handleDelete = async (record) => {
     setLoading(true);
 
     await axios.post(
-      'https://expense-mern-app-liay.onrender.com/api/v1/transactions/delete-transaction',
+      '/api/v1/transactions/delete-transaction',
       {
         transactionId: record._id,
       }
@@ -128,7 +128,7 @@ const handleSubmit = async (values) => {
     setLoading(true);
 
     if (editable) {
-      await axios.post('https://expense-mern-app-liay.onrender.com/api/v1/transactions/edit-transaction', {
+      await axios.post('/api/v1/transactions/edit-transaction', {
         payload: {
           ...values,
           userid: user._id,
@@ -138,7 +138,7 @@ const handleSubmit = async (values) => {
 
       message.success('Transaction Updated Successfully');
     } else {
-      await axios.post('https://expense-mern-app-liay.onrender.com/api/v1/transactions/add-transaction', {
+      await axios.post('/api/v1/transactions/add-transaction', {
         ...values,
         userid: user._id,
       });
