@@ -34,7 +34,7 @@
 
 - HTML5
 - CSS3
-- JavaScript (ES6+)
+- JavaScript
 - React.js
 - Bootstrap
 - Ant Design
